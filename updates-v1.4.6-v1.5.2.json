@@ -1,0 +1,52 @@
+{
+  "apps": {
+    "doctorprescription": {
+      "version": "2.16.1",
+      "versionCode": 25,
+      "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+      "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+        "size": 1443963,
+        "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+        "size": 90043993,
+        "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+      }
+    },
+    "labreport": {
+      "version": "1.5.2",
+      "versionCode": 27,
+      "note_bn": "Widal-এ S. Typhi O/H + S. Paratyphi A-H/B-H চার সারি; Urine রিপোর্টে সব প্যারামিটার আগেই বসানো; Lab Technician লেখা একবার।",
+      "note_en": "Widal now has all four rows (S. Typhi O/H, S. Paratyphi A-H/B-H); Urine report has every parameter pre-set; Lab Technician label appears once.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.2/Janata-Lab-Report-v1.5.2.apk",
+        "size": 595205,
+        "sha256": "781e107a9d4403eed7ff5e30399b4bc316e5728156594dd5b97a51d90aa396ff"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.2/Janata-Lab-Report-Setup-v1.5.2.exe",
+        "size": 85654394,
+        "sha256": "6f4f2055b06bb272c89a0ec956cccc5a46d9737c6fa94efc8483743cc81f6f07"
+      }
+    },
+    "management": {
+      "version": "1.4.6",
+      "versionCode": 34,
+      "note_bn": "Widal-এ S. Typhi O/H + S. Paratyphi A-H/B-H চার সারি; Urine রিপোর্টে সব প্যারামিটার আগেই বসানো; Lab Technician লেখা একবার।",
+      "note_en": "Widal now has all four rows (S. Typhi O/H, S. Paratyphi A-H/B-H); Urine report has every parameter pre-set; Lab Technician label appears once.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.6/Janata-Management-v1.4.6.apk",
+        "size": 1117236,
+        "sha256": "c6cedc90669282ce94ad5dddb786ca1a22ffe560f8707d34f0d7ceb95da26a23"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.6/Janata-Management-Setup-v1.4.6.exe",
+        "size": 116074334,
+        "sha256": "be9c6db7d0942b7a68bd3ea94ab144ad885fe55b75f797a3dded4f342a6931ba"
+      }
+    }
+  }
+}
