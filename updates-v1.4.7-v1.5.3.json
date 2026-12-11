@@ -1,0 +1,52 @@
+{
+  "apps": {
+    "doctorprescription": {
+      "version": "2.16.1",
+      "versionCode": 25,
+      "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+      "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+        "size": 1443963,
+        "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+        "size": 90043993,
+        "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+      }
+    },
+    "labreport": {
+      "version": "1.5.3",
+      "versionCode": 28,
+      "note_bn": "রিপোর্ট ছাপায় টিক: আলাদা আলাদা (প্রতিটা টেস্ট আলাদা পেজে, default) অথবা অটো (সব পর পর)। পছন্দ মনে থাকে।",
+      "note_en": "Report print tick: Separate (each test on its own page, default) or Auto (all one after another). Your choice is remembered.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.3/Janata-Lab-Report-v1.5.3.apk",
+        "size": 595205,
+        "sha256": "203a5540141150dc5d32acbe7300f7a4eb6c35870c1d7e59e6225bc3aeedcdf4"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.3/Janata-Lab-Report-Setup-v1.5.3.exe",
+        "size": 85655341,
+        "sha256": "08231e1a21f99d3afcebbfe7e6798522278b186960a7dda447241159e61118ef"
+      }
+    },
+    "management": {
+      "version": "1.4.7",
+      "versionCode": 35,
+      "note_bn": "রিপোর্ট ছাপায় টিক: আলাদা আলাদা (প্রতিটা টেস্ট আলাদা পেজে, default) অথবা অটো (সব পর পর)। MIS-এর প্রতিটা রিপোর্ট নিজের পুরো পর্দায় খোলে। User Access-এ Manager type; মালিকের টিক সাথে সাথে সেভ। বিল মেমোতে header বড়, দুটো মোবাইল নম্বর, টেস্টের নাম ছোট; Discount From ও Without Vat Amt নেই। PC dashboard-এর হাদিস বাংলা মোডে বাংলায়।",
+      "note_en": "Report print tick: Separate (each test on its own page, default) or Auto (all one after another). Every MIS report opens on its own full screen. Manager type in User Access; owner ticks save at once. Bigger bill-memo header with both mobile numbers, smaller test names; Discount From and Without Vat Amt removed. PC dashboard hadith follows Bengali mode.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.7/Janata-Management-v1.4.7.apk",
+        "size": 1117236,
+        "sha256": "afef62ebe4077e0e1b48285f83e07a55f76af5ff338cc45e06f88965802eb949"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.7/Janata-Management-Setup-v1.4.7.exe",
+        "size": 116077001,
+        "sha256": "6418c611889db94425a97399c1ceb997d4aa7e364a03a4345d4ca4b12ee22264"
+      }
+    }
+  }
+}
