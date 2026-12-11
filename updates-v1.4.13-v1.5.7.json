@@ -1,0 +1,52 @@
+{
+  "apps": {
+    "doctorprescription": {
+      "version": "2.16.1",
+      "versionCode": 25,
+      "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+      "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+        "size": 1443963,
+        "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+        "size": 90043993,
+        "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+      }
+    },
+    "labreport": {
+      "version": "1.5.7",
+      "versionCode": 32,
+      "note_bn": "রোগীর নাম সব বড় হাতের অক্ষরে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+      "note_en": "Patient name in ALL CAPITALS. Install once, then auto-update.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.7/Janata-Lab-Report-v1.5.7.apk",
+        "size": 603397,
+        "sha256": "df396a2aac7b93a94e8442e2821c235d53c2a5fe914e50f91ff860d3e000dd53"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.7/Janata-Lab-Report-Setup-v1.5.7.exe",
+        "size": 85660876,
+        "sha256": "8a352e41b99ab8789549084e0d32d79769d8163f9f4e12f881a53cabca3ce7fa"
+      }
+    },
+    "management": {
+      "version": "1.4.13",
+      "versionCode": 41,
+      "note_bn": "ব্যাকআপের বাকি সব যোগ — পুরনো সিরিয়াল বই (২১,৩০৭), নমুনা ট্র্যাকিং, বিল এডিট/মোছার হিসাব, ফেরত। একবার ইন্সটল, তারপর অটো-আপডেট।",
+      "note_en": "Rest of the backup added — old serial book (21,307), sample tracking, bill edit/delete audit, refunds. Install once, then auto-update.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.13/Janata-Management-v1.4.13.apk",
+        "size": 1563700,
+        "sha256": "618ad1f1f8e0b9e72cd2e41169913bde7ef6a7487cc385e290cecae2f2a88c06"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.13/Janata-Management-Setup-v1.4.13.exe",
+        "size": 116521470,
+        "sha256": "50c7c4847c811d25f77a45e99b52a0ab3a3e12c3b7c7612d4843e3e924326a75"
+      }
+    }
+  }
+}
