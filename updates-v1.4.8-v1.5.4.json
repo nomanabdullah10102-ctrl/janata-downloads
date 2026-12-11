@@ -1,0 +1,52 @@
+{
+  "apps": {
+    "doctorprescription": {
+      "version": "2.16.1",
+      "versionCode": 25,
+      "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+      "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+        "size": 1443963,
+        "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+        "size": 90043993,
+        "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+      }
+    },
+    "labreport": {
+      "version": "1.5.4",
+      "versionCode": 29,
+      "note_bn": "CRPসহ সব টেস্ট রিপোর্টে normal range — CRP POINT METHOD-এও। একবার ইন্সটল, তারপর অটো-আপডেট।",
+      "note_en": "Normal range on every test report, including CRP POINT METHOD. Install once, then auto-update.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.4/Janata-Lab-Report-v1.5.4.apk",
+        "size": 599301,
+        "sha256": "56f9e97ce05f08309324b9981d9a0acbf3715f037e5141e77467ce67e5e85d75"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.4/Janata-Lab-Report-Setup-v1.5.4.exe",
+        "size": 85658429,
+        "sha256": "23ca65090dc2375cda0a308e04a455eaaa212e0c3b00495c241c85b420b6037f"
+      }
+    },
+    "management": {
+      "version": "1.4.8",
+      "versionCode": 36,
+      "note_bn": "CRPসহ সব টেস্ট রিপোর্টে normal range — CRP POINT METHOD-এও। একবার ইন্সটল, তারপর অটো-আপডেট।",
+      "note_en": "Normal range on every test report, including CRP POINT METHOD. Install once, then auto-update.",
+      "android": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.8/Janata-Management-v1.4.8.apk",
+        "size": 1121332,
+        "sha256": "6c921018ed9e1f311a950ace8813a895b2de7a95ddf0189d80f7f99289488343"
+      },
+      "windows": {
+        "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.8/Janata-Management-Setup-v1.4.8.exe",
+        "size": 116080501,
+        "sha256": "937ea62efefb7e5f050045abfb6c9ba6cf1145cff7efeab7c1d772d5d382c199"
+      }
+    }
+  }
+}
