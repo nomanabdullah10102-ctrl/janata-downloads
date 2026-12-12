@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.9",
+   "versionCode": 34,
+   "note_bn": "Urine R/E থেকে WBC Cast, RBC Cast, Tripple Phosphate, Yeast/Candida, Casts, Crystals, Bacteria বাদ দেওয়া হয়েছে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Removed WBC Cast, RBC Cast, Tripple Phosphate, Yeast/Candida, Casts, Crystals and Bacteria from Urine R/E. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.9/Janata-Lab-Report-v1.5.9.apk",
+    "size": 603397,
+    "sha256": "2436d2aa7c536abad571f1cd6f74b06e63e36a15a01c0a82937f6c255fe4d0eb"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.9/Janata-Lab-Report-Setup-v1.5.9.exe",
+    "size": 85661904,
+    "sha256": "7b369d44f6c979759b4d86490cf6de424b8d316d533deabaeb7763e7dac38225"
+   }
+  },
+  "management": {
+   "version": "1.4.21",
+   "versionCode": 49,
+   "note_bn": "Urine R/E থেকে WBC Cast, RBC Cast, Tripple Phosphate, Yeast/Candida, Casts, Crystals, Bacteria বাদ দেওয়া হয়েছে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Removed WBC Cast, RBC Cast, Tripple Phosphate, Yeast/Candida, Casts, Crystals and Bacteria from Urine R/E. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.21/Janata-Management-v1.4.21.apk",
+    "size": 1575988,
+    "sha256": "5e84bc0f53a3a50a9f5d04a78542009c7e6d46f85c755bf044a6406fcfa28c37"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.21/Janata-Management-Setup-v1.4.21.exe",
+    "size": 116533867,
+    "sha256": "1a4234f47c9c2faf74dc62082f18f572d14a4ac8bfcc8a5f6cd2b54db146c991"
+   }
+  },
+  "janataai": {
+   "version": "1.0.28",
+   "versionCode": 29,
+   "note_bn": "ফেসবুক কানেক্ট এখন মোবাইল-পিসি দুই জায়গাতেই: PC-তে কানেক্ট থাকলে সিঙ্ক কোড মোবাইলের চ্যাটে পেস্ট করলেই মোবাইলেও কানেক্ট। চ্যাট এখন জানে পেজ কানেক্ট আছে কিনা — “post koro” লিখলেই নিজে সরাসরি পেজে পোস্ট করে দেবে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Facebook connection now works on mobile and PC together: paste the sync code from PC into the mobile chat and it connects there too. Chat now knows the Page is connected — write “post koro” and it posts directly to the Page. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.28/Noman-Ai-v1.0.28.apk",
+    "size": 1039336,
+    "sha256": "a26eac87e7b3d62118163f18e8ac61aa439d73c18005f12f1f1f3a8ac8ceef3e"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.28/Noman-Ai-Setup-v1.0.28.exe",
+    "size": 115829320,
+    "sha256": "774be1e7960fd2e74c9724b7cd33b819319140cb161b61b9305ce75c9bc9049c"
+   }
+  }
+ }
+}
