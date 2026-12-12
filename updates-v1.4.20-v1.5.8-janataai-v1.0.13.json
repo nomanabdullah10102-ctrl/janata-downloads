@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.8",
+   "versionCode": 33,
+   "note_bn": "Refd. by-তে চেম্বার ডাক্তারদের পুরো নাম ও ডিগ্রি। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Chamber doctors print with full name and degree in Refd. by. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.8/Janata-Lab-Report-v1.5.8.apk",
+    "size": 603397,
+    "sha256": "eca8a811cdd9e59a9f73bde8de1f4d9aafec2c6ede5b0fb0186eb3dd91d916de"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.8/Janata-Lab-Report-Setup-v1.5.8.exe",
+    "size": 85661798,
+    "sha256": "4b91e9b16f311f3607ffe7b3768d411e03f124f5d86f9b4b23392fe01ce19bc3"
+   }
+  },
+  "management": {
+   "version": "1.4.20",
+   "versionCode": 48,
+   "note_bn": "ব্যবহারকারীর Password সেভ/লগইন ঠিক করা হয়েছে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "User password save and login fixed. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.20/Janata-Management-v1.4.20.apk",
+    "size": 1575988,
+    "sha256": "fbe811797011d3a6b1ef5af86563689e762e2b0abf71880964c642a3250d6b1b"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.20/Janata-Management-Setup-v1.4.20.exe",
+    "size": 116533965,
+    "sha256": "5c57c2d0659d3e76c3e396ef96e4d7d4b7d5d502840e9ed514d5fbf1e9ea670b"
+   }
+  },
+  "janataai": {
+   "version": "1.0.13",
+   "versionCode": 14,
+   "note_bn": "🎨 নতুন আইকন — নেভি-টিল গ্রেডিয়েন্টে সাদা \"N\" আর সোনালি AI ঝিলিক। মোবাইল, PC আর অ্যাপের ভিতরেও নতুন আইকন।",
+   "note_en": "New app icon — white \"N\" with a gold AI spark on a navy-to-teal gradient, on mobile, PC and inside the app.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-assistant-ai-v1.0.13/Noman-Assistant-AI-v1.0.13.apk",
+    "size": 912282,
+    "sha256": "a3d2284eeb2ab52a854e733ed1868edd038d3a832c5f03581cad310bd5c275b4"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-assistant-ai-v1.0.13/Noman-Assistant-AI-Setup-v1.0.13.exe",
+    "size": 115701904,
+    "sha256": "e9440fbdc3fca1a3ffe03a71a92f8213e5a0f4f01cf28c045239d6d100161687"
+   }
+  }
+ }
+}
