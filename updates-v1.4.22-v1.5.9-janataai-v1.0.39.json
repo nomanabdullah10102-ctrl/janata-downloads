@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.9",
+   "versionCode": 34,
+   "note_bn": "Urine R/E থেকে WBC Cast, RBC Cast, Tripple Phosphate, Yeast/Candida, Casts, Crystals, Bacteria বাদ দেওয়া হয়েছে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Removed WBC Cast, RBC Cast, Tripple Phosphate, Yeast/Candida, Casts, Crystals and Bacteria from Urine R/E. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.9/Janata-Lab-Report-v1.5.9.apk",
+    "size": 603397,
+    "sha256": "2436d2aa7c536abad571f1cd6f74b06e63e36a15a01c0a82937f6c255fe4d0eb"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.9/Janata-Lab-Report-Setup-v1.5.9.exe",
+    "size": 85661904,
+    "sha256": "7b369d44f6c979759b4d86490cf6de424b8d316d533deabaeb7763e7dac38225"
+   }
+  },
+  "management": {
+   "version": "1.4.22",
+   "versionCode": 50,
+   "note_bn": "সফটওয়্যার থেকে বের হলে প্রতি বার ঢোকার সময় ID আর পাসওয়ার্ড লাগবে — অটো-লগইন বন্ধ। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Every entry now needs ID + password — leaving the software logs you out, no auto-login. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.22/Janata-Management-v1.4.22.apk",
+    "size": 1575988,
+    "sha256": "93ef549dbbca6f1de231d68cd5ec4c8bc4af1355c3d1661a63c416368b23690e"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.22/Janata-Management-Setup-v1.4.22.exe",
+    "size": 116534275,
+    "sha256": "970a4a41457cb3cb690c64592ddd29974315590df18bcb51a78670874a8135b7"
+   }
+  },
+  "janataai": {
+   "version": "1.0.39",
+   "versionCode": 40,
+   "note_bn": "ভিডিও কমান্ড ঠিক: চ্যাটে “ভিডিও বানাও” বা “viedo banate” — যে বানানেই লিখুন, স্ক্রিপ্ট, AI দৃশ্য, ভয়েস আর ক্যাপশনসহ ভিডিও/রিলস এই চ্যাটেই তৈরি হয়ে যাবে, ডাউনলোড করে ফেসবুকে দিন। বিষয় দিলে (যেমন “ডায়াবেটিস নিয়ে ভিডিও বানাও”) সরাসরি বানিয়ে দেবে; শুধু “ভিডিও বানাও” লিখলে বিষয় চেয়ে এক বোতামেই তৈরি। আর “ভিডিও বানাতে পারি না, শুধু স্ক্রিপ্ট দিতে পারি” বলবে না। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Video command fixed: write “video banao” or “viedo banate” in chat — any spelling works; script, AI scenes, voice and captions are made into a video/reel right in chat, download and post to Facebook. With a topic (e.g. “diabetes niye video banao”) it makes it at once; bare “video banao” asks the topic, one button makes it. It will never say it cannot make video. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.39/Noman-Ai-v1.0.39.apk",
+    "size": 1174626,
+    "sha256": "722481ae06fcd51b8988089f094bf719755b053423a9a2b61e4ea0a2ec957b52"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.39/Noman-Ai-Setup-v1.0.39.exe",
+    "size": 115962768,
+    "sha256": "0ed8ad660b95c0001ea12da5caf679a1019f0c06704a780b7b57b160ec1bd44e"
+   }
+  }
+ }
+}
