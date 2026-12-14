@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.11",
+   "versionCode": 36,
+   "note_bn": "PC-তে Report Print অপশন ফিরেছে — হোমে Saved Reports, Owner, Report Print, Report Page Setup সব কার্ডই এখন দেখা যাবে। রিপোর্ট প্রিভিউতে Print, PDF, JPG, PNG, Share আর Report Page Setup বোতাম সরাসরি, ছাপার পেজ বেছে নেওয়া যাবে (শুধু বাছা পেজই ছাপবে)। পেজের মাপ ঠিক রেখে বিভাগ অনুযায়ী আলাদা পেজে রিপোর্ট ছাপবে, প্রতি পেজে হেডারের জায়গা ফাঁকা থাকবে, রোগীর তথ্য ও বিভাগের নাম প্রতি পেজে। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Report Print is back on PC — Saved Reports, Owner, Report Print and Report Page Setup cards all show on Home. The report preview shows Print, PDF, JPG, PNG, Share and Report Page Setup buttons directly, with the print-page chooser (only the chosen page prints). Reports print department-wise keeping exact page measurements, header space blank on every page, patient block and department title on every page. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.11/Janata-Lab-Report-v1.5.11.apk",
+    "size": 611589,
+    "sha256": "2957a4ad60d2a118daa62b95bb40c70c04c17ad44256d7d3b0cb90e52a27adec"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.11/Janata-Lab-Report-Setup-v1.5.11.exe",
+    "size": 85671197,
+    "sha256": "2795a23c9d34488c2c827483cca8fd183436e32ade93a3eb726f7d96ad3166a0"
+   }
+  },
+  "management": {
+   "version": "1.4.25",
+   "versionCode": 53,
+   "note_bn": "বিল মেমোতে QR কোড ফিরে এসেছে — রোগী স্ক্যান করে রিপোর্ট নম্বর ও মোবাইল নম্বর দিয়ে অনলাইনে রিপোর্ট দেখতে পারবেন। মেমোর হেডার ঠিক ১.২ ইঞ্চি, একটু বড়। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "The QR code is back on the bill memo — patients scan it and view the report online with Report No + mobile number. Memo header is exactly 1.2 inch, a bit bigger. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.25/Janata-Management-v1.4.25.apk",
+    "size": 1584180,
+    "sha256": "bb6c93f825556d7e38c95949c3c2eaeb6870f2d9f7d21c4ad7ca2387cc8b7d46"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.25/Janata-Management-Setup-v1.4.25.exe",
+    "size": 116542498,
+    "sha256": "f342d7f429a344fb5e9cc188f9964b3c1c72ab184b0337c96ce0129a30479605"
+   }
+  },
+  "janataai": {
+   "version": "1.0.42",
+   "versionCode": 43,
+   "note_bn": "যে কোনো ছবি, যেভাবে বলবেন সেভাবেই: ছবি পাঠিয়ে লিখুন পোশাক বদল, ব্যাকগ্রাউন্ড বদলে সমুদ্র, পাশে গাড়ি বসাও, মানুষ সরাও, কার্টুন স্টাইল, রঙ বদল, লেখা বসাও, জায়গা বদল — AI এই চ্যাটেই বানিয়ে আগের/পরের ছবি ও ডাউনলোড দেবে, মুখ একই থাকবে (বদলাতে বললেই বদলাবে)। ছবি না পাঠালে চ্যাটেই আপলোড+নির্দেশের ফর্ম। কী না থাকলে প্রিসেট এডিট চলবে, সাথে সৎভাবে কী বসানোর ফর্ম। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Any photo, made exactly as you say: send a photo and write change the dress, background to the sea, add a car beside me, remove that person, cartoon style, change colour, add text, move position — AI makes it in chat with before/after and download, face kept the same unless you ask to change it. No photo: upload+instruction form in chat. No key: preset edit still works, with an honest key form. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.42/Noman-Ai-v1.0.42.apk",
+    "size": 1186914,
+    "sha256": "87a484aaeb8e2a0c0e6e90657b15de98eb8f7524ac256912fc32aeeaca42838f"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.42/Noman-Ai-Setup-v1.0.42.exe",
+    "size": 115975495,
+    "sha256": "f6d610817d9845e854b226245337ed95ed7d1ad6ef6216ec4ed59a02283b9739"
+   }
+  }
+ }
+}
