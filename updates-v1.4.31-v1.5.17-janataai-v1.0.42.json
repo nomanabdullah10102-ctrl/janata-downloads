@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.17",
+   "versionCode": 42,
+   "note_bn": "Blood Group A (-ve) ঠিক হয়েছে — ABO Group + Rh Factor Negative দিলে ছাপায় Blood Group: A (-ve) আর Rh Factor: Negative আসবে, পুরনো report-এও। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Blood Group A (-ve) fixed — ABO Group + Rh Factor Negative now saves and prints Blood Group: A (-ve) with Rh Factor: Negative, including on old reports. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.17/Janata-Lab-Report-v1.5.17.apk",
+    "size": 623877,
+    "sha256": "9415087003757b0dca44e2b07db929519c0d0705ffb26f691762c517bbccf305"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.17/Janata-Lab-Report-Setup-v1.5.17.exe",
+    "size": 85679400,
+    "sha256": "fa768d218fb19b74441b86335a33efcdedbb5d550e50fbd02de553ff9fa6a040"
+   }
+  },
+  "management": {
+   "version": "1.4.31",
+   "versionCode": 59,
+   "note_bn": "Blood Group A (-ve) ঠিক হয়েছে — ABO Group + Rh Factor Negative দিলে ছাপায় Blood Group: A (-ve) আর Rh Factor: Negative আসবে, পুরনো report-এও। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Blood Group A (-ve) fixed — ABO Group + Rh Factor Negative now saves and prints Blood Group: A (-ve) with Rh Factor: Negative, including on old reports. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.31/Janata-Management-v1.4.31.apk",
+    "size": 1592372,
+    "sha256": "aec2da2aaebdce1bd728b1160e9cbee3c8dd7ded73b3e573c86aca5ffa002a9c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.31/Janata-Management-Setup-v1.4.31.exe",
+    "size": 116551487,
+    "sha256": "77da88cff60c797b24cae854d3c1a8d5d0fc374073e2ebc9d41d6c8423e782d1"
+   }
+  },
+  "janataai": {
+   "version": "1.0.42",
+   "versionCode": 43,
+   "note_bn": "যে কোনো ছবি, যেভাবে বলবেন সেভাবেই: ছবি পাঠিয়ে লিখুন পোশাক বদল, ব্যাকগ্রাউন্ড বদলে সমুদ্র, পাশে গাড়ি বসাও, মানুষ সরাও, কার্টুন স্টাইল, রঙ বদল, লেখা বসাও, জায়গা বদল — AI এই চ্যাটেই বানিয়ে আগের/পরের ছবি ও ডাউনলোড দেবে, মুখ একই থাকবে (বদলাতে বললেই বদলাবে)। ছবি না পাঠালে চ্যাটেই আপলোড+নির্দেশের ফর্ম। কী না থাকলে প্রিসেট এডিট চলবে, সাথে সৎভাবে কী বসানোর ফর্ম। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Any photo, made exactly as you say: send a photo and write change the dress, background to the sea, add a car beside me, remove that person, cartoon style, change colour, add text, move position — AI makes it in chat with before/after and download, face kept the same unless you ask to change it. No photo: upload+instruction form in chat. No key: preset edit still works, with an honest key form. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.42/Noman-Ai-v1.0.42.apk",
+    "size": 1186914,
+    "sha256": "87a484aaeb8e2a0c0e6e90657b15de98eb8f7524ac256912fc32aeeaca42838f"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.42/Noman-Ai-Setup-v1.0.42.exe",
+    "size": 115975495,
+    "sha256": "f6d610817d9845e854b226245337ed95ed7d1ad6ef6216ec4ed59a02283b9739"
+   }
+  }
+ }
+}
