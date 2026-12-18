@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.21",
+   "versionCode": 46,
+   "note_bn": "RBS normal range: < 7.8 mmol (< 140 mg/dL)। CRP Negative আগের মতোই। একবার ইনস্টল, তারপর অটো-আপডেট।",
+   "note_en": "RBS normal range: < 7.8 mmol (< 140 mg/dL). CRP Negative unchanged. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.21/Janata-Lab-Report-v1.5.21.apk",
+    "size": 623877,
+    "sha256": "ab154c459f84b6dbb40bdbfba65c04617d93caa5ff894dfa0fc03133390f4d00"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.21/Janata-Lab-Report-Setup-v1.5.21.exe",
+    "size": 85681683,
+    "sha256": "d94f445fe7abba1bfae1b377a2b15dd48a6de1a5374c97e8202ff15d151debab"
+   }
+  },
+  "management": {
+   "version": "1.4.40",
+   "versionCode": 68,
+   "note_bn": "সব লম্বা তালিকায় নাম লিখে খোঁজা যাবে — Accounts-এ ডাক্তারের নাম লিখলেই চলে আসবে, স্ক্রল করতে হবে না।",
+   "note_en": "Type to search every long list — in Accounts, type the doctor's name and it comes up, no scrolling.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.40/Janata-Management-v1.4.40.apk",
+    "size": 1621044,
+    "sha256": "43a7faf96ecab8474b7722b008c41a5a3cfc51fcd681a4c95692a9cc98d91dc3"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.40/Janata-Management-Setup-v1.4.40.exe",
+    "size": 116577646,
+    "sha256": "341404cf122b5deb991b19e91162edceaf3c3f1503fe516323492f954bd0c3d1"
+   }
+  },
+  "janataai": {
+   "version": "1.0.47",
+   "versionCode": 48,
+   "note_bn": "ফেসবুক অটো: প্রতিদিন অটো পোস্ট (অনুমোদনসহ), কমেন্ট অটো-রিপ্লাই, মেসেজ অটো-রিপ্লাই — চ্যাটেই কমান্ড। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Facebook auto: daily auto post (with approval), comment auto-reply, message auto-reply — by chat command. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-v1.0.47.apk",
+    "size": 1330657,
+    "sha256": "275926d3950dfb131ce066eff55b7715a1d5bf3ee534426deea175aa7794177d"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-Setup-v1.0.47.exe",
+    "size": 116113440,
+    "sha256": "a56a884d8afa5e57ba0e065abc45233b5c94c140418dbbdda449b27a5d126a0c"
+   }
+  }
+ }
+}
