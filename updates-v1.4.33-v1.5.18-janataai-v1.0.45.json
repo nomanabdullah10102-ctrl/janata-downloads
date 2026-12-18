@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.18",
+   "versionCode": 43,
+   "note_bn": "Blood Group-এর পুরো ফল এখন এন্ট্রি স্ক্রিনেই দেখা যাবে — ABO Group + Rh Factor দিলেই সাথে সাথে \"Blood Group: B (-ve)\"-এর মতো পুরো ফল বড় করে উঠবে, সেভ/ছাপা আগের মতোই। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "The full Blood Group result now shows on the entry screen itself — choose ABO Group + Rh Factor and the combined result (e.g. \"Blood Group: B (-ve)\") appears instantly; save/print unchanged. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.18/Janata-Lab-Report-v1.5.18.apk",
+    "size": 623877,
+    "sha256": "50b7a7d8504405dc77300c1f653323b6088d8acfa1bbb4ba0221158996360749"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.18/Janata-Lab-Report-Setup-v1.5.18.exe",
+    "size": 85680080,
+    "sha256": "cd1482a5a955a53ca2b3e9ff1dffa27fa2fc4b030ce0e5cd5c0de5ac4db92dfe"
+   }
+  },
+  "management": {
+   "version": "1.4.33",
+   "versionCode": 61,
+   "note_bn": "কর্মী ও হাজিরা এখন আলাদা ফাংশন — কর্মী / হাজিরা / রিপোর্ট (বেতন হিসাব): উপস্থিত, অর্ধ দিন, অনুপস্থিত, অনুমোদিত ছুটি (ছুটিতে টাকা কাটা হয় না), মূল বেতন ও period অনুযায়ী 1 দিনের বেতন, কাটা, বোনাস/ওভারটাইম/অগ্রিম, বেতন দেওয়া ও বাকি, বেতনের স্লিপ ছাপা। আর বিল নম্বর লিখলেই আগের বিল খুলে যাবে — নতুন বিল ও পুরনো সফটওয়্যারের বিল দুটোই। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Employees & Attendance is now its own function — Employees / Attendance / Report (salary account): present, half day, absent, approved leave (never deducted), 1-day salary from basic salary and period, deduction, bonus/overtime/advance, salary paid and balance, salary slip print. And typing a bill number opens that previous bill — new bills and old-software bills alike. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.33/Janata-Management-v1.4.33.apk",
+    "size": 1604660,
+    "sha256": "30e892782173916dd7e5f26c3aee806ba9ff297e8f45d85d2931053b0072ff22"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.33/Janata-Management-Setup-v1.4.33.exe",
+    "size": 116563616,
+    "sha256": "36529a20619769f93f4285256cdc53658f28f8d3d0d77fd949ce71ef170a5ba0"
+   }
+  },
+  "janataai": {
+   "version": "1.0.45",
+   "versionCode": 46,
+   "note_bn": "🎙️ এখন কথা/লেখায় অ্যাপ খুলবে — চ্যাটে বলুন “Facebook খোলো”, “Instagram ওপেন করো”, “ডিসপ্লে সেটিংস খোলো”, “brightness কমাও”, “হোম স্ক্রিনে যাও” — মুখে বলে নিশ্চিত করে অ্যাপ/সেটিংস খুলে দেবে। Facebook, Messenger, WhatsApp, Instagram, YouTube, Play Store, সেটিংস (ডিসপ্লে/Wi-Fi/Bluetooth/সাউন্ড), ক্যামেরা, গ্যালারি, ফোন, কন্টাক্ট, SMS, Chrome, Gmail, Maps, ঘড়ি, ক্যালকুলেটর, ফাইল আর নিজের Management/Lab Report/Doctor & Prescription/Jalal Pharmacy অ্যাপও। অ্যাপ না থাকলে জানিয়ে Play Store লিংক দেবে। “আজকের টাস্ক কী” বললে বাকি টাস্ক, “খবর বলো” বললে আজকের খবর। PC-তে ওয়েবসাইট/Windows সেটিংস খুলবে। সৎ সীমা: অ্যাপ/সেটিংস খুলে দেওয়া যায়, অন্য অ্যাপের ভিতরে টিপ দেওয়া যায় না। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "🎙️ Open apps by voice/chat — say “open Facebook”, “Instagram ওপেন করো”, “ডিসপ্লে সেটিংস খোলো”, “brightness কমাও”, “home screen” and it confirms aloud and opens the app/settings. Facebook, Messenger, WhatsApp, Instagram, YouTube, Play Store, Settings (display/Wi-Fi/Bluetooth/sound), Camera, Gallery, Phone, Contacts, SMS, Chrome, Gmail, Maps, Clock, Calculator, Files and your own Management/Lab Report/Doctor & Prescription/Jalal Pharmacy apps. If an app is missing it says so with a Play Store link. “আজকের টাস্ক কী” reads pending tasks, “খবর বলো” tells today's news. On PC it opens websites/Windows settings. Honest limit: it opens apps/settings; tapping inside another app is not possible. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.45/Noman-Ai-v1.0.45.apk",
+    "size": 1281244,
+    "sha256": "558102ccd03086400040a3beb82406f1d2a69c00dc8dd4bd0d6f20da4f0a025c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.45/Noman-Ai-Setup-v1.0.45.exe",
+    "size": 116064900,
+    "sha256": "30090444213c404982e6f6398b18817091f07cb6529d60540db7dc79815b2388"
+   }
+  }
+ }
+}
