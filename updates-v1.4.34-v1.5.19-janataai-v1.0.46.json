@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.19",
+   "versionCode": 44,
+   "note_bn": "রেফারেন্স রেঞ্জ ঠিক করা হয়েছে — Uric Acid: mg/dL, পুরুষ 3.5–7.2, মহিলা 2.6–6.0; Sugar (RBS): mmol/L, < 7.8 (< 140 mg/dL); Rheumatoid Factor (RF): Negative/Positive, রেফারেন্স Negative। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Reference ranges corrected — Uric Acid: mg/dL, Male 3.5–7.2, Female 2.6–6.0; Sugar (RBS): mmol/L, < 7.8 (< 140 mg/dL); Rheumatoid Factor (RF): Negative/Positive, reference Negative. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.19/Janata-Lab-Report-v1.5.19.apk",
+    "size": 623877,
+    "sha256": "70ae07d974bb2001231d8b04840cce23720cf7640e6a7f631b3f2e17b1c8b29a"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.19/Janata-Lab-Report-Setup-v1.5.19.exe",
+    "size": 85680159,
+    "sha256": "9824b1d98a8dde186cc851b072cddda84de35ecd3d38b52cb644aaa5af9c0a27"
+   }
+  },
+  "management": {
+   "version": "1.4.34",
+   "versionCode": 62,
+   "note_bn": "রেফারেন্স রেঞ্জ ঠিক করা হয়েছে — Uric Acid: mg/dL, পুরুষ 3.5–7.2, মহিলা 2.6–6.0; Sugar (RBS): mmol/L, < 7.8 (< 140 mg/dL); Rheumatoid Factor (RF): Negative/Positive, রেফারেন্স Negative। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Reference ranges corrected — Uric Acid: mg/dL, Male 3.5–7.2, Female 2.6–6.0; Sugar (RBS): mmol/L, < 7.8 (< 140 mg/dL); Rheumatoid Factor (RF): Negative/Positive, reference Negative. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.34/Janata-Management-v1.4.34.apk",
+    "size": 1604660,
+    "sha256": "1e8271333c9411fb5b6f7f2ced02fbdfdd683da4f8583dd6bdf2a113e76ca22f"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.34/Janata-Management-Setup-v1.4.34.exe",
+    "size": 116564673,
+    "sha256": "4ca87f2cfdecf68cd20ca3b2dfc0819a078d4b02a3c983188fab737fec7b04a9"
+   }
+  },
+  "janataai": {
+   "version": "1.0.46",
+   "versionCode": 47,
+   "note_bn": "🧠 Brain / স্মৃতি view, 🎭 Persona (সহকারী/বন্ধু/মেন্টর/মেয়ে কণ্ঠ/ব্যবসায়িক উপদেষ্টা + নিজের persona), 🛠️ নিজের Skill লিখুন (trigger বললেই চলবে), 📰 আজকের খবর বিভাগ অনুযায়ী, 🔎 Google-এর মতো সব Search (অ্যাপের ভিতরে ৯৯ নাম/BCS/ওষুধ/টেস্টের দাম/ডাক্তার/স্মৃতি + ওয়েব), 🎬 ভিডিও স্টুডিও: ছবি থেকে ভিডিও, লেখা থেকে ভিডিও, কার্টুন ভিডিও — চ্যাটেই অ্যানিমেটেড ভিডিও ডাউনলোড + Google Flow prompt pack। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "🧠 Brain/memory view, 🎭 personas (assistant/friend/mentor/female voice/business advisor + custom), 🛠️ write your own skills (run by trigger words), 📰 today's news by category, 🔎 search everything like Google (inside app: 99 names/BCS/medicines/test prices/doctors/memory + web), 🎬 Video Studio: image-to-video, text-to-video, cartoon video — downloadable animated video in chat + Google Flow prompt pack. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.46/Noman-Ai-v1.0.46.apk",
+    "size": 1314204,
+    "sha256": "74f8dd51ffd6ea45c3753f3c7ffdd9acd6ff63728b33f16ece579635a57b3a1f"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.46/Noman-Ai-Setup-v1.0.46.exe",
+    "size": 116099349,
+    "sha256": "eefff408964aacffb440c9c7cf48deac144e933cb188c1ec0e3630c2b776cebb"
+   }
+  }
+ }
+}
