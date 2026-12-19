@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.23",
+   "versionCode": 48,
+   "note_bn": "ডাক্তারের নাম এক লাইনে, স্বাক্ষরের উপরের দাগ নেই।",
+   "note_en": "Doctor name one line, no signature line.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.23/Janata-Lab-Report-v1.5.23.apk",
+    "size": 627973,
+    "sha256": "20bde245a1aa98d042ea02fcae19f13b4c5fef9216d4016d63c4cc8e6e9bce6c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.23/Janata-Lab-Report-Setup-v1.5.23.exe",
+    "size": 85682439,
+    "sha256": "6973603b7e0fe6b478b0c6b046e38b68605a1b5a07afe724fea4cff755ee7f45"
+   }
+  },
+  "management": {
+   "version": "1.4.48",
+   "versionCode": 76,
+   "note_bn": "Indoor ঠিক করা হয়েছে: বেড বদলিতে প্রতিটা বেডের নিজের রেটে হিসাব, ঔষধের স্টক (দিলে কমবে, ফেরতে বাড়বে), পুরনো ব্যবহারকারীদের Indoor permission নিজে থেকে, Indoor-এর টাকা ড্যাশবোর্ড ও হিসাবের আয়ে যোগ হবে। মোবাইল-পিসি sync আগের মতোই।",
+   "note_en": "Indoor fixed: per-bed segment charging on transfer, medicine stock (issue cuts, return restores), Indoor permissions auto-granted to existing users, Indoor cash included in dashboard and accounts income. Mobile-PC sync as before.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.48/Janata-Management-v1.4.48.apk",
+    "size": 1645682,
+    "sha256": "86993ebc5f8991ccd99ef9f434f7865d546b40b0f8e84fdfc38b4d249376267d"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.48/Janata-Management-Setup-v1.4.48.exe",
+    "size": 116601701,
+    "sha256": "1d898502cd9c57db8fe0ca5e395e57eaf4a5b980910dfc08732e8b88ec6cce5f"
+   }
+  },
+  "janataai": {
+   "version": "1.0.47",
+   "versionCode": 48,
+   "note_bn": "ফেসবুক অটো: প্রতিদিন অটো পোস্ট (অনুমোদনসহ), কমেন্ট অটো-রিপ্লাই, মেসেজ অটো-রিপ্লাই — চ্যাটেই কমান্ড। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Facebook auto: daily auto post (with approval), comment auto-reply, message auto-reply — by chat command. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-v1.0.47.apk",
+    "size": 1330657,
+    "sha256": "275926d3950dfb131ce066eff55b7715a1d5bf3ee534426deea175aa7794177d"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-Setup-v1.0.47.exe",
+    "size": 116113440,
+    "sha256": "a56a884d8afa5e57ba0e065abc45233b5c94c140418dbbdda449b27a5d126a0c"
+   }
+  }
+ }
+}
