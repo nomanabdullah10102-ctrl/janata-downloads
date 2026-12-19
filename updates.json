@@ -17,35 +17,35 @@
    }
   },
   "labreport": {
-   "version": "1.5.21",
-   "versionCode": 46,
-   "note_bn": "RBS normal range: < 7.8 mmol (< 140 mg/dL)। CRP Negative আগের মতোই। একবার ইনস্টল, তারপর অটো-আপডেট।",
-   "note_en": "RBS normal range: < 7.8 mmol (< 140 mg/dL). CRP Negative unchanged. Install once, then auto-update.",
+   "version": "1.5.22",
+   "versionCode": 47,
+   "note_bn": "Lipid range: Cholesterol 140–200, Triglycerides 35–135, HDL 35–65, LDL Up to 150 mg/dl।",
+   "note_en": "Lipid ranges updated as specified.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.21/Janata-Lab-Report-v1.5.21.apk",
-    "size": 623877,
-    "sha256": "ab154c459f84b6dbb40bdbfba65c04617d93caa5ff894dfa0fc03133390f4d00"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.22/Janata-Lab-Report-v1.5.22.apk",
+    "size": 627973,
+    "sha256": "299b073594e40e7b8fbf5895fa5d6a7dfd920972da065402d873df46952b18c4"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.21/Janata-Lab-Report-Setup-v1.5.21.exe",
-    "size": 85681683,
-    "sha256": "d94f445fe7abba1bfae1b377a2b15dd48a6de1a5374c97e8202ff15d151debab"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.22/Janata-Lab-Report-Setup-v1.5.22.exe",
+    "size": 85682313,
+    "sha256": "f3b981b4e441c6fd0357753fa31623513d4e9f8151827956b1824939c7fddf86"
    }
   },
   "management": {
-   "version": "1.4.42",
-   "versionCode": 70,
-   "note_bn": "হাজিরায় কি কারণে আসলো না লিখে রাখা যাবে — অনুপস্থিত/অর্ধ দিন/ছুটিতে কারণ (অসুস্থ, পারিবারিক কাজ, ছুটি, ব্যক্তিগত, অন্যান্য বা নিজে লিখুন), পরে বদলানোও যাবে; কারণ মোবাইল-পিসি দুটোতেই sync হবে, মাসিক রিপোর্ট ও বেতনের স্লিপেও দেখাবে।",
-   "note_en": "Attendance reason: record why someone was absent / half day / on leave (quick choices or free text), editable later, syncs mobile-PC, shown in monthly report and salary slip.",
+   "version": "1.4.43",
+   "versionCode": 71,
+   "note_bn": "Lipid range: Cholesterol 140–200, Triglycerides 35–135, HDL 35–65, LDL Up to 150 mg/dl।",
+   "note_en": "Lipid ranges updated as specified.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.42/Janata-Management-v1.4.42.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.43/Janata-Management-v1.4.43.apk",
     "size": 1625140,
-    "sha256": "3704483e8d0fe96abf00fbccf4b691b718724604ca7606e9088ec33ad47cd085"
+    "sha256": "257ea31c20189c3718ddb1d84780d4b58a79a5a5a85bfea1c9a6f5b67f90b185"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.42/Janata-Management-Setup-v1.4.42.exe",
-    "size": 116582173,
-    "sha256": "bfc7a70b56607143b0c62f02187962852975e6d3e2a4cdebe925b3904c260737"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.43/Janata-Management-Setup-v1.4.43.exe",
+    "size": 116582776,
+    "sha256": "5be74ab727688717e686a1178dbca751dd508e9fc7b6a4411f0fec34ff62758e"
    }
   },
   "janataai": {
