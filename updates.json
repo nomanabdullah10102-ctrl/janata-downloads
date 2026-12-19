@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.40",
-   "versionCode": 68,
-   "note_bn": "সব লম্বা তালিকায় নাম লিখে খোঁজা যাবে — Accounts-এ ডাক্তারের নাম লিখলেই চলে আসবে, স্ক্রল করতে হবে না।",
-   "note_en": "Type to search every long list — in Accounts, type the doctor's name and it comes up, no scrolling.",
+   "version": "1.4.41",
+   "versionCode": 69,
+   "note_bn": "বিল নম্বরের জায়গায় আগের বিল নম্বর দিয়ে search করলেই ওখানেই পুরো বিল show করবে — রোগী, টেস্ট, টাকা, বকেয়া, ডাক্তার সব, Edit/Reprint/Due/Reportসহ।",
+   "note_en": "Type a previous bill number in the Bill.No box and search — the whole bill shows right there with Edit/Reprint/Due/Report.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.40/Janata-Management-v1.4.40.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.41/Janata-Management-v1.4.41.apk",
     "size": 1621044,
-    "sha256": "43a7faf96ecab8474b7722b008c41a5a3cfc51fcd681a4c95692a9cc98d91dc3"
+    "sha256": "cd44eba38b83f9df1fbcb785d14f30dba59f3e90ab71a30a90485beec88a084a"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.40/Janata-Management-Setup-v1.4.40.exe",
-    "size": 116577646,
-    "sha256": "341404cf122b5deb991b19e91162edceaf3c3f1503fe516323492f954bd0c3d1"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.41/Janata-Management-Setup-v1.4.41.exe",
+    "size": 116580386,
+    "sha256": "45f6337cffc815a8ba455d473972409e98b232e4a48299e1b03b37a09698e044"
    }
   },
   "janataai": {
