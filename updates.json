@@ -17,35 +17,35 @@
    }
   },
   "labreport": {
-   "version": "1.5.22",
-   "versionCode": 47,
-   "note_bn": "Lipid range: Cholesterol 140–200, Triglycerides 35–135, HDL 35–65, LDL Up to 150 mg/dl।",
-   "note_en": "Lipid ranges updated as specified.",
+   "version": "1.5.23",
+   "versionCode": 48,
+   "note_bn": "ডাক্তারের নাম এক লাইনে, স্বাক্ষরের উপরের দাগ নেই।",
+   "note_en": "Doctor name one line, no signature line.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.22/Janata-Lab-Report-v1.5.22.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.23/Janata-Lab-Report-v1.5.23.apk",
     "size": 627973,
-    "sha256": "299b073594e40e7b8fbf5895fa5d6a7dfd920972da065402d873df46952b18c4"
+    "sha256": "20bde245a1aa98d042ea02fcae19f13b4c5fef9216d4016d63c4cc8e6e9bce6c"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.22/Janata-Lab-Report-Setup-v1.5.22.exe",
-    "size": 85682313,
-    "sha256": "f3b981b4e441c6fd0357753fa31623513d4e9f8151827956b1824939c7fddf86"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.23/Janata-Lab-Report-Setup-v1.5.23.exe",
+    "size": 85682439,
+    "sha256": "6973603b7e0fe6b478b0c6b046e38b68605a1b5a07afe724fea4cff755ee7f45"
    }
   },
   "management": {
-   "version": "1.4.43",
-   "versionCode": 71,
-   "note_bn": "Lipid range: Cholesterol 140–200, Triglycerides 35–135, HDL 35–65, LDL Up to 150 mg/dl।",
-   "note_en": "Lipid ranges updated as specified.",
+   "version": "1.4.44",
+   "versionCode": 72,
+   "note_bn": "ডাক্তারের নাম এক লাইনে, স্বাক্ষরের উপরের দাগ নেই, তারিখ অনুযায়ী সিরিয়াল।",
+   "note_en": "Doctor name one line, no signature line, date-wise serial.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.43/Janata-Management-v1.4.43.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.44/Janata-Management-v1.4.44.apk",
     "size": 1625140,
-    "sha256": "257ea31c20189c3718ddb1d84780d4b58a79a5a5a85bfea1c9a6f5b67f90b185"
+    "sha256": "67f7f3672d4bdc8fc9c5b6276b8dd54efc006c9eeb0d74705ab95db540d7b2b7"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.43/Janata-Management-Setup-v1.4.43.exe",
-    "size": 116582776,
-    "sha256": "5be74ab727688717e686a1178dbca751dd508e9fc7b6a4411f0fec34ff62758e"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.44/Janata-Management-Setup-v1.4.44.exe",
+    "size": 116583905,
+    "sha256": "14f03474d33bd5e10300b1116140c451ea3b941d6485899d25cb141eabbe8ecd"
    }
   },
   "janataai": {
