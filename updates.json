@@ -17,35 +17,35 @@
    }
   },
   "labreport": {
-   "version": "1.5.23",
-   "versionCode": 48,
-   "note_bn": "ডাক্তারের নাম এক লাইনে, স্বাক্ষরের উপরের দাগ নেই।",
-   "note_en": "Doctor name one line, no signature line.",
+   "version": "1.5.24",
+   "versionCode": 49,
+   "note_bn": "Result save থাকবে, ID-তে দেখাবে, online send ঠিক, বিল নম্বরই রিপোর্ট নম্বর।",
+   "note_en": "Saved results by ID, online send fixed, report no = bill no.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.23/Janata-Lab-Report-v1.5.23.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.24/Janata-Lab-Report-v1.5.24.apk",
     "size": 627973,
-    "sha256": "20bde245a1aa98d042ea02fcae19f13b4c5fef9216d4016d63c4cc8e6e9bce6c"
+    "sha256": "b495d0c27034efb6bf03c114a745805c58229ef6f3d1eb1023ca56b2178b4370"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.23/Janata-Lab-Report-Setup-v1.5.23.exe",
-    "size": 85682439,
-    "sha256": "6973603b7e0fe6b478b0c6b046e38b68605a1b5a07afe724fea4cff755ee7f45"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.24/Janata-Lab-Report-Setup-v1.5.24.exe",
+    "size": 85684161,
+    "sha256": "cd787a99ebaf5f04bd34de3ac2d182407a92ae7d981f1f1202741b14f462d20f"
    }
   },
   "management": {
-   "version": "1.4.48",
-   "versionCode": 76,
-   "note_bn": "Indoor ঠিক করা হয়েছে: বেড বদলিতে প্রতিটা বেডের নিজের রেটে হিসাব, ঔষধের স্টক (দিলে কমবে, ফেরতে বাড়বে), পুরনো ব্যবহারকারীদের Indoor permission নিজে থেকে, Indoor-এর টাকা ড্যাশবোর্ড ও হিসাবের আয়ে যোগ হবে। মোবাইল-পিসি sync আগের মতোই।",
-   "note_en": "Indoor fixed: per-bed segment charging on transfer, medicine stock (issue cuts, return restores), Indoor permissions auto-granted to existing users, Indoor cash included in dashboard and accounts income. Mobile-PC sync as before.",
+   "version": "1.4.49",
+   "versionCode": 77,
+   "note_bn": "Result save থাকবে, ID-তে দেখাবে, online send ঠিক, বিল নম্বরই রিপোর্ট নম্বর।",
+   "note_en": "Saved results by ID, online send fixed, report no = bill no.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.48/Janata-Management-v1.4.48.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.49/Janata-Management-v1.4.49.apk",
     "size": 1645682,
-    "sha256": "86993ebc5f8991ccd99ef9f434f7865d546b40b0f8e84fdfc38b4d249376267d"
+    "sha256": "ec30b2e70cb19cb624dfd1dc03a07f86ef3aca50f0d22c1322fe557d26fa80e5"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.48/Janata-Management-Setup-v1.4.48.exe",
-    "size": 116601701,
-    "sha256": "1d898502cd9c57db8fe0ca5e395e57eaf4a5b980910dfc08732e8b88ec6cce5f"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.49/Janata-Management-Setup-v1.4.49.exe",
+    "size": 116603359,
+    "sha256": "a4c15bec6167220e46cbab33324e1f591fb444044075099b86e242d332555edb"
    }
   },
   "janataai": {
