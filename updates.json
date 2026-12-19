@@ -49,19 +49,19 @@
    }
   },
   "janataai": {
-   "version": "1.0.47",
-   "versionCode": 48,
-   "note_bn": "ফেসবুক অটো: প্রতিদিন অটো পোস্ট (অনুমোদনসহ), কমেন্ট অটো-রিপ্লাই, মেসেজ অটো-রিপ্লাই — চ্যাটেই কমান্ড। একবার ইন্সটল, তারপর অটো-আপডেট।",
-   "note_en": "Facebook auto: daily auto post (with approval), comment auto-reply, message auto-reply — by chat command. Install once, then auto-update.",
+   "version": "1.0.48",
+   "versionCode": 49,
+   "note_bn": "চ্যাটে বললেই APK/software বানানোর ব্যবস্থা।",
+   "note_en": "Build APK/software from chat.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-v1.0.47.apk",
-    "size": 1330657,
-    "sha256": "275926d3950dfb131ce066eff55b7715a1d5bf3ee534426deea175aa7794177d"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/janataai-v1.0.48/Noman-Ai-v1.0.48.apk",
+    "size": 1351204,
+    "sha256": "d9faeea390e583e66754304be435cd974a609fec25fe9b123521ea3b2db41488"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-Setup-v1.0.47.exe",
-    "size": 116113440,
-    "sha256": "a56a884d8afa5e57ba0e065abc45233b5c94c140418dbbdda449b27a5d126a0c"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/janataai-v1.0.48/Noman-Ai-Setup-v1.0.48.exe",
+    "size": 116137474,
+    "sha256": "e5e8626dcf906c5fad91a3640c1d21bdab35b949b24c24dd36615678587f4d5c"
    }
   }
  }
