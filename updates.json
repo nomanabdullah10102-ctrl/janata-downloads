@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.44",
-   "versionCode": 72,
-   "note_bn": "ডাক্তারের নাম এক লাইনে, স্বাক্ষরের উপরের দাগ নেই, তারিখ অনুযায়ী সিরিয়াল।",
-   "note_en": "Doctor name one line, no signature line, date-wise serial.",
+   "version": "1.4.45",
+   "versionCode": 73,
+   "note_bn": "সব কাজ Enter দিয়ে: বিলের ঘর থেকে ঘরে Enter, Remarks mouse-এ, Enter দিয়েই Save & Print ও প্রিন্ট। Discount-এ Tk/% keyboard দিয়েই (% বা T চাপুন)। বিল এডিট, বকেয়া আদায়, হিসাব আর কর্মীর ফর্মেও Enter চলবে।",
+   "note_en": "Everything by Enter: field-to-field in the bill, Remarks by mouse, Enter through Save & Print and printing. Discount Tk/% by keyboard (% or T). Enter flow in bill edit, due collection, accounts and employee forms too.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.44/Janata-Management-v1.4.44.apk",
-    "size": 1625140,
-    "sha256": "67f7f3672d4bdc8fc9c5b6276b8dd54efc006c9eeb0d74705ab95db540d7b2b7"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.45/Janata-Management-v1.4.45.apk",
+    "size": 1629236,
+    "sha256": "16142dad12ffaf3d1f831ca2c9e11bbc477f3e7cad89e1aa84d2924880e1d65b"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.44/Janata-Management-Setup-v1.4.44.exe",
-    "size": 116583905,
-    "sha256": "14f03474d33bd5e10300b1116140c451ea3b941d6485899d25cb141eabbe8ecd"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.45/Janata-Management-Setup-v1.4.45.exe",
+    "size": 116586456,
+    "sha256": "d420fb8b6e8e1d47b019f79961151f6d95c28802efd42698484d717b399dd747"
    }
   },
   "janataai": {
