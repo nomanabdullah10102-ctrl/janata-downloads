@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.46",
-   "versionCode": 74,
-   "note_bn": "Indoor চালু: ওয়ার্ড/বেড, ভর্তি, চার্জ, পরীক্ষা, অগ্রিম/বকেয়া, বেড বদলি, ছাড়পত্র ও ফাইনাল বিল, ইনডোর রিপোর্ট। একবার ইনস্টল, তারপর অটো-আপডেট।",
-   "note_en": "Indoor added: ward/bed, admission, charges, investigations, advance/due, bed transfer, discharge & final bill, indoor reports. Install once, then auto-update.",
+   "version": "1.4.47",
+   "versionCode": 75,
+   "note_bn": "আগের বিলে নতুন টেস্ট যোগ করলে আলাদা panel আসবে না — আগের বিলটাই প্রথম বিলের মতো Bill Ui ফর্মে খুলবে, টেস্ট যোগ করে Save & Print দিলে একই নম্বরে ওই বিলটাই বদলাবে, মোট/বকেয়া/ফেরত নিজে হিসাব হবে।",
+   "note_en": "Adding a test to a previous bill: no separate panel — the previous bill opens in the Bill Ui form like the first bill; Save & Print changes that same bill, same number, totals/due/refund recalculated.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.46/Janata-Management-v1.4.46.apk",
-    "size": 1641586,
-    "sha256": "a5447fcc1dfbe823603d38cb83c9643466936c7f927ec613fa9487f64fd46d98"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.47/Janata-Management-v1.4.47.apk",
+    "size": 1637490,
+    "sha256": "e09be56cd8b20f83b7439476532b77429d17f33e924eed02abfe356574ae72c4"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.46/Janata-Management-Setup-v1.4.46.exe",
-    "size": 116599222,
-    "sha256": "d0cd0393c13058167dd2610cea4a8376d8526780378366937d88f750824fa0b6"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.47/Janata-Management-Setup-v1.4.47.exe",
+    "size": 116596850,
+    "sha256": "026fa3374986158dc51896db5b8f0288d375a1f58561bdc7ecc03bb6cc92f311"
    }
   },
   "janataai": {
