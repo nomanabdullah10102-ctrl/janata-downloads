@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.41",
-   "versionCode": 69,
-   "note_bn": "বিল নম্বরের জায়গায় আগের বিল নম্বর দিয়ে search করলেই ওখানেই পুরো বিল show করবে — রোগী, টেস্ট, টাকা, বকেয়া, ডাক্তার সব, Edit/Reprint/Due/Reportসহ।",
-   "note_en": "Type a previous bill number in the Bill.No box and search — the whole bill shows right there with Edit/Reprint/Due/Report.",
+   "version": "1.4.42",
+   "versionCode": 70,
+   "note_bn": "হাজিরায় কি কারণে আসলো না লিখে রাখা যাবে — অনুপস্থিত/অর্ধ দিন/ছুটিতে কারণ (অসুস্থ, পারিবারিক কাজ, ছুটি, ব্যক্তিগত, অন্যান্য বা নিজে লিখুন), পরে বদলানোও যাবে; কারণ মোবাইল-পিসি দুটোতেই sync হবে, মাসিক রিপোর্ট ও বেতনের স্লিপেও দেখাবে।",
+   "note_en": "Attendance reason: record why someone was absent / half day / on leave (quick choices or free text), editable later, syncs mobile-PC, shown in monthly report and salary slip.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.41/Janata-Management-v1.4.41.apk",
-    "size": 1621044,
-    "sha256": "cd44eba38b83f9df1fbcb785d14f30dba59f3e90ab71a30a90485beec88a084a"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.42/Janata-Management-v1.4.42.apk",
+    "size": 1625140,
+    "sha256": "3704483e8d0fe96abf00fbccf4b691b718724604ca7606e9088ec33ad47cd085"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.41/Janata-Management-Setup-v1.4.41.exe",
-    "size": 116580386,
-    "sha256": "45f6337cffc815a8ba455d473972409e98b232e4a48299e1b03b37a09698e044"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.42/Janata-Management-Setup-v1.4.42.exe",
+    "size": 116582173,
+    "sha256": "bfc7a70b56607143b0c62f02187962852975e6d3e2a4cdebe925b3904c260737"
    }
   },
   "janataai": {
