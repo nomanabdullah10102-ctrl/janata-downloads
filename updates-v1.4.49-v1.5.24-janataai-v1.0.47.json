@@ -1,0 +1,68 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.24",
+   "versionCode": 49,
+   "note_bn": "Result save থাকবে, ID-তে দেখাবে, online send ঠিক, বিল নম্বরই রিপোর্ট নম্বর।",
+   "note_en": "Saved results by ID, online send fixed, report no = bill no.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.24/Janata-Lab-Report-v1.5.24.apk",
+    "size": 627973,
+    "sha256": "b495d0c27034efb6bf03c114a745805c58229ef6f3d1eb1023ca56b2178b4370"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.24/Janata-Lab-Report-Setup-v1.5.24.exe",
+    "size": 85684161,
+    "sha256": "cd787a99ebaf5f04bd34de3ac2d182407a92ae7d981f1f1202741b14f462d20f"
+   }
+  },
+  "management": {
+   "version": "1.4.49",
+   "versionCode": 77,
+   "note_bn": "Result save থাকবে, ID-তে দেখাবে, online send ঠিক, বিল নম্বরই রিপোর্ট নম্বর।",
+   "note_en": "Saved results by ID, online send fixed, report no = bill no.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.49/Janata-Management-v1.4.49.apk",
+    "size": 1645682,
+    "sha256": "ec30b2e70cb19cb624dfd1dc03a07f86ef3aca50f0d22c1322fe557d26fa80e5"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.49/Janata-Management-Setup-v1.4.49.exe",
+    "size": 116603359,
+    "sha256": "a4c15bec6167220e46cbab33324e1f591fb444044075099b86e242d332555edb"
+   }
+  },
+  "janataai": {
+   "version": "1.0.47",
+   "versionCode": 48,
+   "note_bn": "ফেসবুক অটো: প্রতিদিন অটো পোস্ট (অনুমোদনসহ), কমেন্ট অটো-রিপ্লাই, মেসেজ অটো-রিপ্লাই — চ্যাটেই কমান্ড। একবার ইন্সটল, তারপর অটো-আপডেট।",
+   "note_en": "Facebook auto: daily auto post (with approval), comment auto-reply, message auto-reply — by chat command. Install once, then auto-update.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-v1.0.47.apk",
+    "size": 1330657,
+    "sha256": "275926d3950dfb131ce066eff55b7715a1d5bf3ee534426deea175aa7794177d"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-ai-v1.0.47/Noman-Ai-Setup-v1.0.47.exe",
+    "size": 116113440,
+    "sha256": "a56a884d8afa5e57ba0e065abc45233b5c94c140418dbbdda449b27a5d126a0c"
+   }
+  }
+ }
+}
