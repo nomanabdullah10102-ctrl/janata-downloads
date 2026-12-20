@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.58",
-   "versionCode": 86,
-   "note_bn": "Software আটকে থাকা ঠিক করা হয়েছে।",
-   "note_en": "App freeze fixed.",
+   "version": "1.4.59",
+   "versionCode": 87,
+   "note_bn": "খুললেই সঙ্গে সঙ্গে online, storage আটকাবে না।",
+   "note_en": "Instant online, storage no longer blocks.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.58/Janata-Management-v1.4.58.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.59/Janata-Management-v1.4.59.apk",
     "size": 1711218,
-    "sha256": "a401b73d48ebe83245dc264c74dabea91ccf93044ede8e1f00cb9fd0c87562d1"
+    "sha256": "708f47e5154f03a1001d392814741e1c3d5503a5df0413ce862650f16f7677b6"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.58/Janata-Management-Setup-v1.4.58.exe",
-    "size": 116668065,
-    "sha256": "0c68b2757a322ee6aacde8956044d13831301fb0857784b5669319f990f20ee8"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.59/Janata-Management-Setup-v1.4.59.exe",
+    "size": 116669374,
+    "sha256": "b6f7fb124725e10adebb65a55d9b8392953ed993d8e2749471a98644b42f186b"
    }
   },
   "janataai": {
