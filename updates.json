@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.61",
-   "versionCode": 89,
-   "note_bn": "আজকের বিল নিজে থেকে online যাবে।",
-   "note_en": "Today's bills force-sync online.",
+   "version": "1.4.62",
+   "versionCode": 90,
+   "note_bn": "আজকের বিল/report update ঠিক করা হয়েছে।",
+   "note_en": "Today's bill/report update fixed.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.61/Janata-Management-v1.4.61.apk",
-    "size": 1715314,
-    "sha256": "1ce52cffb6f235c5c12710001dcb81a1ca10b347de62e375904a81f07fe71242"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.62/Janata-Management-v1.4.62.apk",
+    "size": 1719410,
+    "sha256": "68c40d9f65d7d19b4835595793ae37bee10b03040440fba95db9e1338bb4164c"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.61/Janata-Management-Setup-v1.4.61.exe",
-    "size": 116673782,
-    "sha256": "6593e0c4a1aaa5dc3ed7d622b281f5121756c76852e9009fa84fdb34fa974bd0"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.62/Janata-Management-Setup-v1.4.62.exe",
+    "size": 116677152,
+    "sha256": "9c7acfa240972be2f2d81afa600132b519999e848916caf71c911ff8e2f3aca0"
    }
   },
   "janataai": {
