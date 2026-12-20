@@ -17,35 +17,35 @@
    }
   },
   "labreport": {
-   "version": "1.5.31",
-   "versionCode": 56,
-   "note_bn": "Refd. by ও signature নাম ১ লাইনে, delivery date auto।",
-   "note_en": "Refd/signature name one line, delivery date auto.",
+   "version": "1.5.32",
+   "versionCode": 57,
+   "note_bn": "Storage full ঠিক, sync আটকাবে না।",
+   "note_en": "Storage full fixed, sync works.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.31/Janata-Lab-Report-v1.5.31.apk",
-    "size": 726277,
-    "sha256": "5f2fc5a5504683cdb3677f4e1d62d30c75fc42fa12f22e179520dde41d663a05"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.32/Janata-Lab-Report-v1.5.32.apk",
+    "size": 730373,
+    "sha256": "aa2524be86586215493e62ca9aa831e46bcef77860ecc866a126708697a88831"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.31/Janata-Lab-Report-Setup-v1.5.31.exe",
-    "size": 85756495,
-    "sha256": "7940dfb24377a3f75d073fe13fb32832d17f1d26a4a98205c44ac78450c9e3ec"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.32/Janata-Lab-Report-Setup-v1.5.32.exe",
+    "size": 85758479,
+    "sha256": "f0c0d2bab04fe67a6e96c4a49e1f37298e3a492a556df7d5a589a4a63c6348e1"
    }
   },
   "management": {
-   "version": "1.4.56",
-   "versionCode": 84,
-   "note_bn": "Refd. by ও signature নাম ১ লাইনে, delivery date auto।",
-   "note_en": "Refd/signature name one line, delivery date auto.",
+   "version": "1.4.57",
+   "versionCode": 85,
+   "note_bn": "Storage full ঠিক, sync আটকাবে না।",
+   "note_en": "Storage full fixed, sync works.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.56/Janata-Management-v1.4.56.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.57/Janata-Management-v1.4.57.apk",
     "size": 1707122,
-    "sha256": "b0154eec2107281b1d4ba6561ace0c77d2d56d35be46ed43bdcebff1f0e31d35"
+    "sha256": "a3dbbdf98734f6838883559c8dc61aeb619b710f9a97911e55f08127d7a7e394"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.56/Janata-Management-Setup-v1.4.56.exe",
-    "size": 116663888,
-    "sha256": "1335ea3d7c0f5aac41bc476c3d46684794440c17f70f7a8ad4cbd0e4ea98a2ef"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.57/Janata-Management-Setup-v1.4.57.exe",
+    "size": 116666731,
+    "sha256": "09c6ce68aa476c11b59cd88f54055624808a9b20faa33429c70cf90bfa02f20f"
    }
   },
   "janataai": {
