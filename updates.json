@@ -33,19 +33,19 @@
    }
   },
   "management": {
-   "version": "1.4.65",
-   "versionCode": 93,
-   "note_bn": "এক পাশে Technician, আরেক পাশে Doctor নাম।",
-   "note_en": "Technician and doctor names on both sides.",
+   "version": "1.4.66",
+   "versionCode": 94,
+   "note_bn": "PC-তে USG report পুরো দেখা ও print হবে।",
+   "note_en": "USG report fully visible and printable on PC.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.65/Janata-Management-v1.4.65.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.66/Janata-Management-v1.4.66.apk",
     "size": 1719410,
-    "sha256": "bcd01dd2d13905de711000fe8e624e56f13e6b40fd548b7cd107201ed4af5c39"
+    "sha256": "7e72b24b201f75a906e279b53837e0f3cf7a13d1cfe862296867b7b5964a0c72"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.65/Janata-Management-Setup-v1.4.65.exe",
-    "size": 116678918,
-    "sha256": "12129de4922b0e045bee71bd1c2b35f116eb16b13c93794c2dd93b751d825fbf"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.66/Janata-Management-Setup-v1.4.66.exe",
+    "size": 116679110,
+    "sha256": "0f2073cda798b76b7e43047bccee72f2cc3b9ad1113ff8e6305ac9cd2516ce31"
    }
   },
   "janataai": {
