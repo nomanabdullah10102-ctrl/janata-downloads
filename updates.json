@@ -17,35 +17,35 @@
    }
   },
   "labreport": {
-   "version": "1.5.37",
-   "versionCode": 62,
-   "note_bn": "Bilirubin এখন mg/dL-এ।",
-   "note_en": "Bilirubin now in mg/dL.",
+   "version": "1.5.38",
+   "versionCode": 63,
+   "note_bn": "USG Whole Abdomen report নামসহ print হবে।",
+   "note_en": "USG Whole Abdomen report prints by name.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.37/Janata-Lab-Report-v1.5.37.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.38/Janata-Lab-Report-v1.5.38.apk",
     "size": 730373,
-    "sha256": "ea52f8d914631113c7bc0aaef0e0ff89f71bd8a6635dfc439aeff79e697a4829"
+    "sha256": "e8470880f3373365be79efb652711494dd0339705cb1521c5f3fbbab54393b3a"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.37/Janata-Lab-Report-Setup-v1.5.37.exe",
-    "size": 85760640,
-    "sha256": "2664405e94e1c9e4255b521f8f296337272d69d81adb02a6150c6ce1eeef6c04"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.38/Janata-Lab-Report-Setup-v1.5.38.exe",
+    "size": 85761347,
+    "sha256": "4a326e31a144dece539e69eadaa960d04f7029ffbcd089fc04d8d5ea82ed8075"
    }
   },
   "management": {
-   "version": "1.4.67",
-   "versionCode": 95,
-   "note_bn": "Bilirubin এখন mg/dL-এ।",
-   "note_en": "Bilirubin now in mg/dL.",
+   "version": "1.4.68",
+   "versionCode": 96,
+   "note_bn": "Pathology + imaging সব report একসাথে আসবে।",
+   "note_en": "Pathology and imaging reports together.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.67/Janata-Management-v1.4.67.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.68/Janata-Management-v1.4.68.apk",
     "size": 1723506,
-    "sha256": "9d255311d8a37d02683ef64763c7865d6c0457f4646b537ef84e4db2aafea53f"
+    "sha256": "eb5f45e0599af16b776514cde9beab890442c78cc1d03fa35c4d9ddc0d1dcf27"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.67/Janata-Management-Setup-v1.4.67.exe",
-    "size": 116679925,
-    "sha256": "5bbc449e2cc5b03342e4dc3191edd4b41d66b281a1ea3fcbe0f54c653413950a"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.68/Janata-Management-Setup-v1.4.68.exe",
+    "size": 116680659,
+    "sha256": "53c8043f74874ae3c796d671becbed0a5b763649533774c59501471854f4d531"
    }
   },
   "janataai": {
