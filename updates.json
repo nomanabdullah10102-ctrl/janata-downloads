@@ -17,35 +17,35 @@
    }
   },
   "labreport": {
-   "version": "1.5.38",
-   "versionCode": 63,
-   "note_bn": "USG Whole Abdomen report নামসহ print হবে।",
-   "note_en": "USG Whole Abdomen report prints by name.",
+   "version": "1.5.39",
+   "versionCode": 64,
+   "note_bn": "Doctor-এর নাম ভাষা অনুযায়ী আসবে।",
+   "note_en": "Doctor names follow language mode.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.38/Janata-Lab-Report-v1.5.38.apk",
-    "size": 730373,
-    "sha256": "e8470880f3373365be79efb652711494dd0339705cb1521c5f3fbbab54393b3a"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.39/Janata-Lab-Report-v1.5.39.apk",
+    "size": 734469,
+    "sha256": "075e9f2a19318aa537db8f5202bfc12417b2125d1912b5b04d06e6aba4107c88"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.38/Janata-Lab-Report-Setup-v1.5.38.exe",
-    "size": 85761347,
-    "sha256": "4a326e31a144dece539e69eadaa960d04f7029ffbcd089fc04d8d5ea82ed8075"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/lab-report-v1.5.39/Janata-Lab-Report-Setup-v1.5.39.exe",
+    "size": 85762239,
+    "sha256": "6d3695f0e47f3f6e539de4e15f89b836cfed9e76d6098ac63a5472e546e78a73"
    }
   },
   "management": {
-   "version": "1.4.68",
-   "versionCode": 96,
-   "note_bn": "Pathology + imaging সব report একসাথে আসবে।",
-   "note_en": "Pathology and imaging reports together.",
+   "version": "1.4.69",
+   "versionCode": 97,
+   "note_bn": "Doctor-এর নাম ভাষা অনুযায়ী আসবে।",
+   "note_en": "Doctor names follow language mode.",
    "android": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.68/Janata-Management-v1.4.68.apk",
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.69/Janata-Management-v1.4.69.apk",
     "size": 1723506,
-    "sha256": "eb5f45e0599af16b776514cde9beab890442c78cc1d03fa35c4d9ddc0d1dcf27"
+    "sha256": "0420611473e16bf0989f0b85d1160ac6cfea1042ec291890daa82516a62c8310"
    },
    "windows": {
-    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.68/Janata-Management-Setup-v1.4.68.exe",
-    "size": 116680659,
-    "sha256": "53c8043f74874ae3c796d671becbed0a5b763649533774c59501471854f4d531"
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.69/Janata-Management-Setup-v1.4.69.exe",
+    "size": 116681142,
+    "sha256": "318583a2bacbdc19ec0788f119bc571ca27d6ca8d0234ef11ccc05d69da4c5e7"
    }
   },
   "janataai": {
