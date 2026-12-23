@@ -1,0 +1,111 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.1",
+   "versionCode": 25,
+   "note_bn": "উপদেশ সেভ করে রাখা যাবে — পরে টিপ দিলেই প্রেসক্রিপশনে বসে যাবে।",
+   "note_en": "Save your advice lines once — tap one and it goes into the prescription.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-v2.16.1.apk",
+    "size": 1443963,
+    "sha256": "22e124e001cca74311108f72fc6e407ce77c30bcfa53bf82903afe223ed0765c"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctor-prescription-v2.16.1/Doctor-and-Prescription-Setup-v2.16.1.exe",
+    "size": 90043993,
+    "sha256": "e580cb49e7de863fa76f0da46308b7e82e545229ad88098c84643240ea920047"
+   }
+  },
+  "labreport": {
+   "version": "1.5.45",
+   "versionCode": 70,
+   "note_bn": "Incomplete Abortion আলাদা option।",
+   "note_en": "Incomplete abortion separate option.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/labreport-v1.5.45/Janata-Lab-Report-v1.5.45.apk",
+    "size": 771333,
+    "sha256": "2acfa70355309e6a870c13733c612594f1beac0f6202da0900f69a8b2fc25527"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/labreport-v1.5.45/Janata-Lab-Report-Setup-v1.5.45.exe",
+    "size": 85790945,
+    "sha256": "9948a47b0f3e32f0685354f3f995c393f8e4dee8311b2ac43178fef753ed94b1"
+   }
+  },
+  "management": {
+   "version": "1.4.84",
+   "versionCode": 112,
+   "note_bn": "Incomplete Abortion আলাদা option।",
+   "note_en": "Incomplete abortion separate option.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.84/Janata-Management-v1.4.84.apk",
+    "size": 1768562,
+    "sha256": "b7769068b3eb6c240e7257b1aff660c8c917e9379f8b5b5d9c44c9d4467d108e"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.84/Janata-Management-Setup-v1.4.84.exe",
+    "size": 116728149,
+    "sha256": "c8284d64021f6f0575c62ebf03b20c3547d9382c4045175d716cb04ddd2aff2e"
+   }
+  },
+  "janataai": {
+   "version": "1.0.48",
+   "versionCode": 49,
+   "note_bn": "চ্যাটে বললেই APK/software বানানোর ব্যবস্থা।",
+   "note_en": "Build APK/software from chat.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/janataai-v1.0.48/Noman-Ai-v1.0.48.apk",
+    "size": 1351204,
+    "sha256": "d9faeea390e583e66754304be435cd974a609fec25fe9b123521ea3b2db41488"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/janataai-v1.0.48/Noman-Ai-Setup-v1.0.48.exe",
+    "size": 116137474,
+    "sha256": "e5e8626dcf906c5fad91a3640c1d21bdab35b949b24c24dd36615678587f4d5c"
+   }
+  },
+  "tvserial": {
+   "version": "1.0.8",
+   "versionCode": 9,
+   "note_bn": "নিচের ad scrolling রঙিন।",
+   "note_en": "Scrolling colourful ad.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/tv-serial-v1.0.8/Janata-TV-Serial-v1.0.8.apk",
+    "size": 522872,
+    "sha256": "04fe16abdcad160a66ec73bc1ffa7eba004c4d7482dccf5fdee01780be8f6bb5"
+   }
+  },
+  "serialremote": {
+   "version": "1.0.5",
+   "versionCode": 6,
+   "note_bn": "সংযোগ ঠিক।",
+   "note_en": "Connection fix.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/serial-remote-v1.0.5/Janata-Serial-Remote-v1.0.5.apk",
+    "size": 584244,
+    "sha256": "b666b48b6498c1a7ed6f482359ed6db2fa97ae85e661ef162492e4914051c911"
+   }
+  },
+  "nomanmouse": {
+   "version": "1.0.10",
+   "versionCode": 11,
+   "note_bn": "TV D-pad/mouse সব অ্যাপে, cursor।",
+   "note_en": "TV D-pad/mouse everywhere, cursor.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-mouse-v1.0.10/Noman-Mouse-v1.0.10.apk",
+    "size": 482096,
+    "sha256": "c1adc9e086f986932d0ce11fea6a72ebf2e09b92426fc4121f880b700efa260e"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-mouse-v1.0.10/Noman-Mouse-Setup-v1.0.10.exe",
+    "size": 115177820,
+    "sha256": "09d5895144dc1b93cf4f683bc857da5f8bd19bcf37695769713b36480021176f"
+   },
+   "tv": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-mouse-v1.0.10/Noman-Mouse-TV-v1.0.10.apk",
+    "size": 475688,
+    "sha256": "5b4296ad20c67d320db554736b5bed639cc4e47753d4ca1d26feec279dd6bb67"
+   }
+  }
+ }
+}
