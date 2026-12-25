@@ -1,0 +1,123 @@
+{
+ "apps": {
+  "doctorprescription": {
+   "version": "2.16.2",
+   "versionCode": 26,
+   "note_bn": "শিশু ডোজ + সাধারণ case।",
+   "note_en": "Children dose + common cases.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctorprescription-v2.16.2/Doctor-and-Prescription-v2.16.2.apk",
+    "size": 1493115,
+    "sha256": "af602e834a04176bd060ead15d1f1fc1a314a83df7ba5a8da2ee0959ce17b3ae"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/doctorprescription-v2.16.2/Doctor-and-Prescription-Setup-v2.16.2.exe",
+    "size": 90078232,
+    "sha256": "ea71350c1d84b29c7f315f40035851a9d10463d53f692fc0044c2e0479f4961a"
+   }
+  },
+  "labreport": {
+   "version": "1.5.50",
+   "versionCode": 75,
+   "note_bn": "Gender উপরে, Dr নাম নিচে, contact ১১ digit, report ১ page, JDC logo।",
+   "note_en": "Gender top, Dr name bottom, 11-digit contact, 1-page reports, JDC logo.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/labreport-v1.5.50/Janata-Lab-Report-v1.5.50.apk",
+    "size": 890185,
+    "sha256": "2b585b0534de76c0b275763d53f4babbd083777701926fe5f4ab5d7685360fc4"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/labreport-v1.5.50/Janata-Lab-Report-Setup-v1.5.50.exe",
+    "size": 85895641,
+    "sha256": "d58b29ca9d4b15b0f246690252d0ca35011afd14ebc16479d51d7d81427ab1c4"
+   }
+  },
+  "management": {
+   "version": "1.4.91",
+   "versionCode": 119,
+   "note_bn": "Gender উপরে, Dr নাম নিচে, contact ১১ digit, report ১ page, JDC logo।",
+   "note_en": "Gender top, Dr name bottom, 11-digit contact, 1-page reports, JDC logo.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.91/Janata-Management-v1.4.91.apk",
+    "size": 1871030,
+    "sha256": "accddfb3382e2ff73f1ddd56fd38cfd074734de4421b4486577ea278731310f0"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/management-v1.4.91/Janata-Management-Setup-v1.4.91.exe",
+    "size": 116827734,
+    "sha256": "4d5cbb031be85ad18d55384b75a183d4a3171e005ff3542070d6789a524f17ed"
+   }
+  },
+  "janataai": {
+   "version": "1.0.49",
+   "versionCode": 50,
+   "note_bn": "HSC class বিভাগভিত্তিক।",
+   "note_en": "HSC classes by department.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/janataai-v1.0.49/Noman-Ai-v1.0.49.apk",
+    "size": 1392223,
+    "sha256": "29b4fe2392cc67c4434e169d1855956a32bd747adb5a9dfb4354fc762633d089"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/janataai-v1.0.49/Noman-Ai-Setup-v1.0.49.exe",
+    "size": 116177465,
+    "sha256": "2b2bf02f710b55b77c0c87cc025b5791c1bdd336f19064c861458b41c2eef039"
+   }
+  },
+  "tvserial": {
+   "version": "1.0.8",
+   "versionCode": 9,
+   "note_bn": "নিচের ad scrolling রঙিন।",
+   "note_en": "Scrolling colourful ad.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/tv-serial-v1.0.8/Janata-TV-Serial-v1.0.8.apk",
+    "size": 522872,
+    "sha256": "04fe16abdcad160a66ec73bc1ffa7eba004c4d7482dccf5fdee01780be8f6bb5"
+   }
+  },
+  "serialremote": {
+   "version": "1.0.5",
+   "versionCode": 6,
+   "note_bn": "সংযোগ ঠিক।",
+   "note_en": "Connection fix.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/serial-remote-v1.0.5/Janata-Serial-Remote-v1.0.5.apk",
+    "size": 584244,
+    "sha256": "b666b48b6498c1a7ed6f482359ed6db2fa97ae85e661ef162492e4914051c911"
+   }
+  },
+  "nomanmouse": {
+   "version": "1.0.24",
+   "versionCode": 25,
+   "note_bn": "TV enable ঠিক।",
+   "note_en": "TV enable fixed.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-mouse-v1.0.24/Noman-Mouse-v1.0.24.apk",
+    "size": 531248,
+    "sha256": "dbd755436b35e61afaad39ee75f943c4216a0a76b6edae2ae924ef1052103f6d"
+   },
+   "windows": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-mouse-v1.0.24/Noman-Mouse-Setup-v1.0.24.exe",
+    "size": 115211159,
+    "sha256": "bfa791679720e3c87b6cbfe58be9fc80e500acadbbeeca3e9d15928a1f68cacd"
+   },
+   "tv": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-mouse-v1.0.24/Noman-Mouse-TV-v1.0.24.apk",
+    "size": 523820,
+    "sha256": "4ab6030e99320bd4163c39e3a896aab0e532a127bd4e8eab26da58228c08ff68"
+   }
+  },
+  "nomantv": {
+   "name": "Noman TV",
+   "version": "1.0.0",
+   "versionCode": 1,
+   "note_bn": "TV channel + নিজের playlist।",
+   "note_en": "TV channels + own playlist.",
+   "android": {
+    "url": "https://github.com/nomanabdullah10102-ctrl/janata-downloads/releases/download/noman-tv-v1.0.0/Noman-TV-v1.0.0.apk",
+    "size": 30080,
+    "sha256": "a0a3477532958baa7c521c04fa7f72d4354cf802f8dac977ffc3d35045ae31a2"
+   }
+  }
+ }
+}
